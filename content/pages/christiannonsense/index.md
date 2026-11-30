@@ -1,7 +1,7 @@
 ---
 title: "Why Christianity Makes Zero Sense to Me"
 date: "2026-10-10"
-lastmod: "2026-10-10"
+lastmod: "2026-11-30"
 math: false
 toc: True
 ---
@@ -60,6 +60,9 @@ Despite eternal fire-and-brimstone hell not having a biblical basis, Catholics w
 Rather than try to explain the unfathomable concept of eternity, I'll drop a few pieces of media I'm fond of:
 
 * [SCP-7179: E is for Eternity](https://scp-wiki.wikidot.com/scp-7179)
+
+<a href="https://scp-wiki.wikidot.com/scp-7179"><img alt="SCP-7179" style="max-width:45ch; display: block; margin: auto;" src="7179.png"></a>
+
 
 ---
 
