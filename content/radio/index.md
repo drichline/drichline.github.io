@@ -419,6 +419,12 @@ let track_list = [
           path:`https://radio.perilune.space/cartalk.mp3`,
           image:"cartalk.jpg"
       },
+      {
+          name:"You Bet Your Garden",
+          artist:"NPR",
+          path:`https://radio.perilune.space/ybyg.mp3`,
+          image:"ybyg.jpg"
+      },
   ];
   
 // THATS ALL TY :3
